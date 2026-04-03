@@ -1,0 +1,58 @@
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs & Debug
+# ========================
+*.log
+*.txt
+
+# ========================
+# Environment / Secrets
+# ========================
+.env
+
+# Database config (IMPORTANT)
+includes/db.php
+config/db.php
+db.php
+
+# Any config files with credentials
+config.php
+
+# ========================
+# Payment / API Secrets
+# ========================
+includes/mpesa_token.php
+mpesa_token.php
+
+# ========================
+# Cache / Temp
+# ========================
+/cache/
+/tmp/
+
+# ========================
+# IDE / Editor Files
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# Dependencies (if any)
+# ========================
+/vendor/
+/node_modules/
+
+# ========================
+# User uploads (optional)
+# ========================
+/uploads/
+
+# ========================
+# SQL dumps (optional - if sensitive)
+# ========================
+*.sql
